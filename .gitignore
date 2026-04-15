@@ -4,9 +4,6 @@ yolov8x.pt
 # 历史记录文件
 history.json
 
-# 测试文件
-test/
-
 # Python编译文件
 __pycache__/
 *.pyc
