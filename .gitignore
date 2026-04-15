@@ -1,0 +1,20 @@
+# 模型文件
+yolov8x.pt
+
+# 历史记录文件
+history.json
+
+# 测试文件
+test/
+
+# Python编译文件
+__pycache__/
+*.pyc
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# IDE文件
+.vscode/
+.idea/
